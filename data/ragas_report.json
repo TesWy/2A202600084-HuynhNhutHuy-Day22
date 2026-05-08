@@ -1,0 +1,17 @@
+{
+  "prompt_v1_scores": {
+    "faithfulness": 0.9353333333333333,
+    "answer_relevancy": 0.8737413208478376,
+    "context_recall": 0.7933333333333334,
+    "context_precision": 0.7751777777531847
+  },
+  "prompt_v2_scores": {
+    "faithfulness": 0.9433333333333332,
+    "answer_relevancy": 0.4719198412324887,
+    "context_recall": 0.81,
+    "context_precision": 0.8008944444186242
+  },
+  "best_faithfulness": 0.9433333333333332,
+  "target_met": true,
+  "analysis": "V1 and V2 were both revised to be source-grounded. V1 uses a concise paragraph style, while V2 uses a two-line Core idea/Grounding format. The intent is to preserve prompt version differences while avoiding unsupported advice or external examples."
+}
